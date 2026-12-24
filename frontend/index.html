@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twiggy Genie | AI Food Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head><body><header class="navbar">
+    <div class="logo">🍔 Twiggy Genie</div>
+    <span class="online-status">● AI Assistant Online</span>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <span class="tag">✨ SMART FOOD ORDERING</span>
+        <h1>Your Food Cravings,<br>
+            <span>Our AI Magic!</span>
+        </h1>
+        <p>Discover restaurants, explore menus and order your favourite food using AI.</p>
+    </section>
+
+    <section class="chat-card">
+
+        <div class="chat-header">
+            <div class="bot-icon">🤖</div>
+            <div>
+                <h2>Twiggy AI Assistant</h2>
+                <p>Your personal food ordering assistant</p>
+            </div>
+            <span class="status">Online</span>
+        </div>
+
+        <div id="chatMessages" class="chat-messages">
+            <div class="bot-message">
+                Hello! Welcome to Twiggy Genie! 🍕
+                <br><br>
+                I'm your AI food assistant. What would you like to eat today?
+            </div>
+        </div>
+
+        <div class="suggestions">
+            <button onclick="quickMessage('Show restaurants in Bengaluru')">
+                🍽️ Restaurants
+            </button>
+
+            <button onclick="quickMessage('Find vegetarian dishes')">
+                🥗 Veg Food
+            </button>
+
+            <button onclick="quickMessage('Show my cart')">
+                🛒 My Cart
+            </button>
+        </div>
+
+        <div class="chat-input">
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Ask Twiggy Genie anything about food..."
+            >
+
+            <button onclick="sendMessage()">Send ➤</button>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Twiggy Genie | Powered by Gemini AI & MCP</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

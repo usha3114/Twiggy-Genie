@@ -463,9 +463,13 @@ async def chat_endpoint(data: dict):
     server_params = StdioServerParameters(
         command=sys.executable,
         args=[
-            "-u",
-            str(BASE_DIR / "mcp_server" / "server.py")
-        ]
+        "-u",
+        str(BASE_DIR / "mcp_server" / "server.py")
+        ],
+        env={
+          **os.environ,
+          "PORT": os.getenv("PORT", "8000")
+        }
     )
 
     try:

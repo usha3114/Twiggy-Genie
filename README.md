@@ -90,6 +90,23 @@ API Documentation:
 
 Open "frontend/index.html" in your browser using VS Code Live Server or another local web server.
 
+## 📸 Project Screenshots
+
+### 1. Homepage
+![Homepage](screenshots/homepage.png)
+
+### 2. Restaurant Search
+![Restaurant Search](screenshots/restaurant-search.png)
+
+### 3. Menu Display
+![Menu Display](screenshots/menu-display.png)
+
+### 4. Cart Details
+![Cart Details](screenshots/cart-details.png)
+
+### 5. Order Confirmation
+![Order Confirmation](screenshots/order-confirmation.png)
+
 🔄 System Workflow
 
 1. User enters a food-related request.

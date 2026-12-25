@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+import os
 
 import httpx
 from mcp.server.fastmcp import FastMCP
@@ -9,7 +10,7 @@ mcp = FastMCP("Twiggy Genie")
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATASET_DIR = BASE_DIR / "dataset"
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = f"http://127.0.0.1:{os.getenv('PORT', '8000')}"
 
 with open(DATASET_DIR / "restaurants.json", encoding="utf-8") as file:
     restaurants = json.load(file)
